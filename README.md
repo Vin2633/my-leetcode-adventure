@@ -1,2 +1,15 @@
 # My LeetCode Adventure
 This repo documents my learning progress using [LeetCode](https://leetcode.com/), and I'll be keeping track of my attempts on problems with it.
+
+# Solved Problems
+---
+## Easy (Count: 2)
+- **1.** Two Sum
+- **3884.** First Matching Character From Both Ends
+
+## Medium (Count: 3)
+- **3561.** Resulting String After Adjacent Removals
+- **2295.** Replace Elements in an Array
+- **3732.** Maximum Product of Three Elements After One Replacement
+
+## Hard (Count: )
